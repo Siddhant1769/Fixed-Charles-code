@@ -1,0 +1,44 @@
+// Charles Edge
+// CS310-T301
+// M9: Discussion
+
+#include <iostream>
+using namespace std;
+
+// This is the base class
+class Student {
+public:
+    void makeSound() {
+        cout << "The student says hi." << endl;
+    }
+};
+
+// This is the child class 1
+class SchoolClass : public Student {
+public:
+    void study() {
+        cout << "\n";
+        cout << "The class is studying the lecture material." << endl;
+    }
+};
+
+// This is the child class 2
+class GroupProject : public Student {  // Fixed typo: studn3t → Student
+public:
+    void collaborate() {
+        cout << "The students are working on this project together." << endl;
+    }
+};
+
+int main() {
+    SchoolClass myClass;
+    myClass.makeSound();
+    myClass.study();
+
+    GroupProject team;
+    team.collaborate();
+
+    // Removed undefined method call: myClass.plygame();
+
+    return 0;
+}
